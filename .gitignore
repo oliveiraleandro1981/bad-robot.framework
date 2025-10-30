@@ -1,25 +1,17 @@
-#Executaveis
-*.ex5
-#Outros
-experts.dat
-/Profiles
-/Indicators
-/Experts
-/Logs
-/Files
+# Node
+node_modules/
+npm-debug.log
+yarn-error.log
 
-/Include/Experts/
-/Include/Generic/
-/Include/Expert/
-/Include/Graphics/
-/Include/Indicators/
-/Include/Math/
-/Include/MovingAverages.mqh
-/Include/OpenCL/
-/Include/Strings/
-/Include/VirtualKeys.mqh
-/Include/WinAPI/
-/Scripts/
+# Expo
+.expo/
+dist/
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
 
-
-/Include/Generic
+# Others
+/jules-scratch/
+expo.log
